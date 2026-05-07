@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fffaf0;
+  --foreground: #111111;
+  --a1-black: #070707;
+  --a1-charcoal: #171717;
+  --a1-gold: #b8872a;
+  --a1-gold-bright: #d9aa3f;
+  --a1-red: #b41219;
+  --a1-blue: #1779a6;
+  --a1-ivory: #fffaf0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--a1-black);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+a,
+button {
+  outline-offset: 4px;
+}
+
+::selection {
+  background: var(--a1-gold);
+  color: var(--a1-black);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
