@@ -128,6 +128,66 @@ export const siteContent = {
     "After serving my country in the military for over 20 years, at peace and at war, I moved into mitigation because I saw another way to serve. I worked as a lead crew chief for top-rated businesses in the industry for nearly 10 years, then started building my own mitigation company one client at a time.",
   ownerPromise:
     "My background shaped a commitment to detail, hard work, and quality service. Whether the damage is water or fire, claim or no claim, A1 Mitigation is built to deliver outstanding results every time.",
+  chatIntro:
+    "I can answer quick questions about A1 Mitigation services, emergency response, insurance support, and service areas.",
+  chatFallback:
+    "I may not have that exact answer here. For the fastest help, call A1 Mitigation at 470-772-0717 and tell us what happened.",
+  chatSuggestions: [
+    "Do you offer 24/7 emergency response?",
+    "Do you work with insurance claims?",
+    "What areas do you serve?",
+    "Can you help with mold?",
+  ],
+  faqs: [
+    {
+      question: "Do you offer 24/7 emergency response?",
+      answer:
+        "Yes. A1 Mitigation is positioned for 24/7 emergency response for water, fire, smoke, mold, and restoration needs across Metro Atlanta. Call 470-772-0717 for the fastest help.",
+      keywords: ["24/7", "emergency", "urgent", "after hours", "night", "weekend", "response"],
+    },
+    {
+      question: "What should I do first after water damage?",
+      answer:
+        "Call first so extraction, drying, and documentation can start quickly. If it is safe, stop the water source and avoid walking through affected areas more than necessary.",
+      keywords: ["water", "flood", "leak", "pipe", "extraction", "drying", "what should i do"],
+    },
+    {
+      question: "Do you work with insurance claims?",
+      answer:
+        "Yes. A1 Mitigation documents damage with photos, moisture notes, and mitigation records, and can coordinate with your insurance claim. Claim or no claim, the priority is stopping secondary damage.",
+      keywords: ["insurance", "claim", "claims", "adjuster", "documentation", "photos"],
+    },
+    {
+      question: "What areas do you serve?",
+      answer:
+        "A1 Mitigation serves Metro Atlanta, including Atlanta, Decatur, Marietta, Sandy Springs, College Park, East Point, Smyrna, and Brookhaven.",
+      keywords: ["area", "areas", "serve", "service area", "atlanta", "decatur", "marietta", "sandy springs", "college park", "east point", "smyrna", "brookhaven"],
+    },
+    {
+      question: "Can you help with mold?",
+      answer:
+        "Yes. A1 Mitigation provides containment-minded mold remediation support for moisture issues that can become health and property risks.",
+      keywords: ["mold", "remediation", "mildew", "moisture", "fungus"],
+    },
+    {
+      question: "Do you handle fire and smoke damage?",
+      answer:
+        "Yes. A1 Mitigation supports fire and smoke damage cleanup, including smoke, soot, odor concerns, and restoration coordination.",
+      keywords: ["fire", "smoke", "soot", "odor", "burn", "cleanup"],
+    },
+    {
+      question: "Are you certified?",
+      answer:
+        "A1 Mitigation highlights IICRC certification, veteran-led service, and restoration crew leadership experience.",
+      keywords: ["certified", "iicrc", "certification", "trained", "qualified"],
+    },
+    {
+      question: "Who owns A1 Mitigation?",
+      answer:
+        "A1 Mitigation is a veteran Black female owned business built from 20+ years of military service and nearly 10 years of restoration crew leadership.",
+      keywords: ["owner", "owned", "veteran", "black female", "military", "about"],
+    },
+  ],
 } as const;
 
 export type SiteContent = typeof siteContent;

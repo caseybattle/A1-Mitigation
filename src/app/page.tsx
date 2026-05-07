@@ -1,5 +1,7 @@
 import { ContactCta } from "@/components/contact-cta";
 import { EmergencyBand } from "@/components/emergency-band";
+import { FaqChatWidget } from "@/components/faq-chat-widget";
+import { FaqSection } from "@/components/faq-section";
 import { HeroSection } from "@/components/hero-section";
 import { OwnerStory } from "@/components/owner-story";
 import { ProcessSection } from "@/components/process-section";
@@ -47,9 +49,11 @@ export default function Home() {
         <TrustSection content={siteContent} />
         <ProcessSection steps={siteContent.process} />
         <OwnerStory content={siteContent} />
+        <FaqSection content={siteContent} />
         <ContactCta content={siteContent} />
       </main>
       <StickyMobileCta content={siteContent} />
+      <FaqChatWidget content={siteContent} />
     </>
   );
 }
